@@ -1,0 +1,17 @@
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\bin\x86\Debug\net48\Database\TIB_BANK.accdb
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\bin\x86\Debug\net48\TIB_BANK.exe.config
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\bin\x86\Debug\net48\TIB_BANK.exe
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\bin\x86\Debug\net48\TIB_BANK.pdb
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\obj\x86\Debug\net48\TIB_BANK.csproj.AssemblyReference.cache
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\obj\x86\Debug\net48\TIB_BANK.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\obj\x86\Debug\net48\TIB_BANK.AssemblyInfoInputs.cache
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\obj\x86\Debug\net48\TIB_BANK.AssemblyInfo.cs
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\obj\x86\Debug\net48\TIB_BANK.csproj.CoreCompileInputs.cache
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\obj\x86\Debug\net48\TIB_BANK.exe
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\obj\x86\Debug\net48\TIB_BANK.pdb
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\bin\x86\Debug\net48_check\Database\TIB_BANK.accdb
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\bin\x86\Debug\net48_check\TIB_BANK.exe.config
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\bin\x86\Debug\net48_check\TIB_BANK.exe
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\bin\x86\Debug\net48_check\TIB_BANK.pdb
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\obj\x86\Debug\net48\TIB_BANK.Forms.FrmGiris.resources
+c:\Users\ismet\OneDrive\Desktop\Odev\TIB_BANK\TIB_BANK\obj\x86\Debug\net48\TIB_BANK.csproj.GenerateResource.cache
